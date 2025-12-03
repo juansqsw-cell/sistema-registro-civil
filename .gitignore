@@ -1,0 +1,27 @@
+# Root .gitignore for the entire project
+# Ignore large directories that are already handled by sub-.gitignores
+prueba_backend/vendor/
+prueba_backend/node_modules/
+prueba_frontend/node_modules/
+prueba_frontend/.next/
+
+# Environment files
+.env*
+!.env.example
+
+# Logs
+*.log
+server.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+.fleet/
+
+# Temporary files
+*.tmp
+*.bak

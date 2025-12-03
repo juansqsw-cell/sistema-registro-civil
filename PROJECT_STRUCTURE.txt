@@ -1,0 +1,251 @@
+ESTRUCTURA COMPLETA DEL PROYECTO: SISTEMA NACIONAL DE REGISTRO CIVIL
+================================================================
+
+Este archivo contiene la estructura completa de directorios y archivos del proyecto,
+excluyendo carpetas grandes como vendor/, node_modules/, .next/, .git/, etc.
+
+RAÍZ DEL PROYECTO (C:\laragon\www\prueba02)
+==========================================
+
+.gitignore
+estructura_proyecto.txt
+
+prueba_backend/
+├── app/
+│   ├── Console/
+│   │   └── Commands/
+│   │       └── TestEmail.php
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── AdminController.php
+│   │   │   ├── AuthController.php
+│   │   │   ├── BusquedaController.php
+│   │   │   ├── ModoDualController.php
+│   │   │   ├── RegistroController.php
+│   │   │   └── RegistroSeguroController.php
+│   │   ├── Middleware/
+│   │   │   ├── Admin.php
+│   │   │   ├── AdminPrincipal.php
+│   │   │   ├── AdminSecundario.php
+│   │   │   ├── LogRegistroActions.php
+│   │   │   ├── ModoDual.php
+│   │   │   └── RiskAnalysis.php
+│   │   └── Requests/
+│   ├── Models/
+│   │   ├── AdminPrincipal.php
+│   │   ├── AdminSecundario.php
+│   │   ├── AuditoryLog.php
+│   │   ├── Bloqueo.php
+│   │   ├── HistorialIp.php
+│   │   ├── RegistroAtencion.php
+│   │   ├── RegistroDefuncion.php
+│   │   ├── RegistroMatrimonio.php
+│   │   ├── RegistroNacimiento.php
+│   │   ├── SolicitudRegistro.php
+│   │   └── User.php
+│   ├── Notifications/
+│   │   └── EventoSospechosoNotification.php
+│   ├── Providers/
+│   │   ├── AppServiceProvider.php
+│   │   ├── AuthServiceProvider.php
+│   │   ├── BroadcastServiceProvider.php
+│   │   ├── EventServiceProvider.php
+│   │   └── RouteServiceProvider.php
+│   ├── Rules/
+│   │   └── PasswordPolicy.php
+│   └── Services/
+│       ├── AdvancedLoggerService.php
+│       ├── EncryptionService.php
+│       ├── EventoSeguridadService.php
+│       ├── ModoDualService.php
+│       ├── RiskAnalysisService.php
+│       └── SecureErrorService.php
+├── bootstrap/
+│   ├── app.php
+│   └── cache/
+│       ├── packages.php
+│       └── services.php
+├── config/
+│   ├── app.php
+│   ├── auth.php
+│   ├── broadcasting.php
+│   ├── cache.php
+│   ├── cors.php
+│   ├── database.php
+│   ├── filesystems.php
+│   ├── hashing.php
+│   ├── jwt.php
+│   ├── logging.php
+│   ├── mail.php
+│   ├── queue.php
+│   ├── sanctum.php
+│   ├── services.php
+│   ├── session.php
+│   └── view.php
+├── database/
+│   ├── factories/
+│   │   └── UserFactory.php
+│   ├── migrations/
+│   │   ├── 2014_10_12_000000_create_users_table.php
+│   │   ├── 2014_10_12_100000_create_password_reset_tokens_table.php
+│   │   ├── 2019_08_19_000000_create_failed_jobs_table.php
+│   │   ├── 2019_12_14_000001_create_personal_access_tokens_table.php
+│   │   ├── 2024_01_01_000000_create_registros_nacimiento_table.php
+│   │   ├── 2024_01_01_000001_create_registros_matrimonio_table.php
+│   │   ├── 2024_01_01_000002_create_registros_defuncion_table.php
+│   │   ├── 2024_01_01_000003_create_registros_atencion_table.php
+│   │   ├── 2024_01_01_000004_create_auditory_logs_table.php
+│   │   ├── 2024_01_01_000005_create_bloqueos_table.php
+│   │   ├── 2024_01_01_000006_create_historial_ips_table.php
+│   │   ├── 2024_01_01_000007_create_admin_principals_table.php
+│   │   ├── 2024_01_01_000008_create_admin_secundarios_table.php
+│   │   ├── 2024_01_01_000009_create_solicitudes_registro_table.php
+│   │   └── 2024_01_01_000010_create_document_prices_table.php
+│   ├── seeders/
+│   │   ├── AdminPrincipalSeeder.php
+│   │   ├── DatabaseSeeder.php
+│   │   ├── DocumentPriceSeeder.php
+│   │   └── RegistroNacimientoSeeder.php
+│   └── factories/
+├── public/
+│   ├── .htaccess
+│   ├── favicon.ico
+│   ├── index.php
+│   ├── opcache_reset.php
+│   └── robots.txt
+├── resources/
+│   ├── views/
+│   │   ├── emails/
+│   │   │   ├── bienvenida_automatica.blade.php
+│   │   │   ├── confirmation.blade.php
+│   │   │   ├── confirm_request.blade.php
+│   │   │   ├── download_link.blade.php
+│   │   │   ├── password_reset.blade.php
+│   │   │   ├── revision_solicitud.blade.php
+│   │   │   └── verification.blade.php
+│   │   └── welcome.blade.php
+├── routes/
+│   ├── api.php
+│   ├── channels.php
+│   ├── console.php
+│   └── web.php
+├── storage/
+│   ├── app/
+│   │   └── public/
+│   ├── framework/
+│   │   ├── cache/
+│   │   ├── sessions/
+│   │   ├── testing/
+│   │   └── views/
+│   └── logs/
+├── tests/
+│   └── Feature/
+│       └── ExampleTest.php
+├── .editorconfig
+├── .env.example
+├── .gitattributes
+├── .gitignore
+├── artisan
+├── composer.json
+├── composer.lock
+├── package.json
+├── phpunit.xml
+├── README.md
+└── vite.config.js
+
+prueba_frontend/
+├── app/
+│   ├── (no-footer)/
+│   │   └── layout.tsx
+│   ├── (with-footer)/
+│   │   └── layout.tsx
+│   ├── admin/
+│   │   ├── dashboard/
+│   │   │   ├── AdminList.tsx
+│   │   │   ├── AdminSecundarioForm.tsx
+│   │   │   ├── AssignAdminSecundarioForm.tsx
+│   │   │   ├── AuditLogPanel.tsx
+│   │   │   ├── DnisPendientesList.tsx
+│   │   │   ├── page.tsx
+│   │   │   ├── RegistroAtencionForm.tsx
+│   │   │   ├── RegistroAtencionList.tsx
+│   │   │   ├── RegistroDefuncionForm.tsx
+│   │   │   ├── RegistroDefuncionList.tsx
+│   │   │   ├── RegistroMatrimonioForm.tsx
+│   │   │   ├── RegistroMatrimonioList.tsx
+│   │   │   ├── RegistroNacimientoForm.tsx
+│   │   │   └── RegistroNacimientoList.tsx
+│   │   ├── dnis-pendientes/
+│   │   │   └── page.tsx
+│   │   ├── ip-blocks/
+│   │   │   └── page.tsx
+│   │   └── layout.tsx
+│   ├── components/
+│   │   ├── FloatingParticles.tsx
+│   │   ├── Footer.tsx
+│   │   ├── ModoSelector.tsx
+│   │   ├── RoleGuard.tsx
+│   │   ├── SancionNotification.tsx
+│   │   └── SancionNotificationProvider.tsx
+│   ├── download/
+│   │   └── [token]/
+│   │       └── page.tsx
+│   ├── error.tsx
+│   ├── forgot-password/
+│   │   └── page.tsx
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── login/
+│   │   ├── page.tsx
+│   │   ├── page_backup.tsx
+│   │   ├── page_backup_final.tsx
+│   │   └── page_clean.tsx
+│   ├── page.tsx
+│   ├── register/
+│   │   └── page.tsx
+│   ├── reset-password/
+│   │   └── page.tsx
+│   ├── set-password/
+│   │   └── [token]/
+│   │       └── page.tsx
+│   ├── user/
+│   │   ├── busqueda-avanzada/
+│   │   │   └── page.tsx
+│   │   ├── dashboard/
+│   │   │   ├── page.tsx
+│   │   │   └── temp.tsx
+│   │   ├── documentos/
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+├── lib/
+│   ├── api.ts
+│   ├── config.ts
+│   ├── errorHandler.ts
+│   ├── pdfGenerator.ts
+│   ├── secureStorage.ts
+│   ├── strictValidation.ts
+│   ├── types.ts
+│   └── validation.ts
+├── .env.local
+├── .gitignore
+├── README.md
+├── eslint.config.mjs
+├── next-env.d.ts
+├── next.config.ts
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── start_dev.js
+├── tailwind.config.js
+├── tsconfig.json
+└── tsconfig.tsbuildinfo
+
+NOTAS IMPORTANTES:
+==================
+- Las carpetas vendor/, node_modules/, .next/, .git/ están excluidas porque son generadas automáticamente
+- Para instalar dependencias: 
+  * Backend: composer install
+  * Frontend: npm install
+- Archivos de configuración sensibles (.env) están en .gitignore
+- El proyecto usa Laravel 10 + Next.js 15 + TypeScript
